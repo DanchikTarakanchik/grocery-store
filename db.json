@@ -1,5 +1,11 @@
 {
     "users": [
-        
+        {
+            "id": 2,
+            "name": "lotsl",
+            "surname": "hyz",
+            "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYjwd9K1LjKxZIO6ybb8EmMTnUNTeiHOYZclWSJOPhAA&s=10",
+            "balance": 301
+        }       
     ]
 }
