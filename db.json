@@ -35,8 +35,8 @@
             "id": 3,
             "name": "The Portrait of Markov",
             "catagory": "horror novel",
-            "price": 239
+            "price": 239,
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9pBoDagLv_hqXpzTlQjNzGjZMe4ErTGSSFw4MRcQO1w&s=10"
         }
-
     ]
 }
