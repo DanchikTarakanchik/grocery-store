@@ -37,6 +37,19 @@
             "catagory": "horror novel",
             "price": 239,
             "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9pBoDagLv_hqXpzTlQjNzGjZMe4ErTGSSFw4MRcQO1w&s=10"
+        },
+        {
+            "id": 4,
+            "name": "phone",
+            "specs": "18 pro max",
+            "category": "iphone",
+            "price": 50000
+        },
+        {
+            "id": 2,
+            "name": "chundere",
+            "prise": 2000,
+            "photo_url":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEonAacmD8gwsq9F78mHx68Ir4mi4-eXT695aR7NznOw&s=10"
         }
     ]
 }
