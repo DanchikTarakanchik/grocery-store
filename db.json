@@ -31,6 +31,12 @@
     
     ],
     "products": [
+        {
+            "id": 3,
+            "name": "The Portrait of Markov",
+            "catagory": "horror novel",
+            "price": 239
+        }
 
     ]
 }
