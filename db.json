@@ -1,5 +1,11 @@
 {
     "users": [
-        
+        {
+            "id": 1,
+            "name": "Danil",
+            "surname": "Kovalchuk",
+            "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQvD1q9_CukRUzTi5XXiqx1a3KEF16gvrh_Wrj4VhCJA&s=10",
+            "balance": 1989
+        }
     ]
 }
