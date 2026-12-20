@@ -31,6 +31,12 @@
     
     ],
     "products": [
-
+        {
+            "id": 4,
+            "name": "phone",
+            "specs": "18 pro max",
+            "category": "iphone",
+            "price": 50000
+        }
     ]
 }
