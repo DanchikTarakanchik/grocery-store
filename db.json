@@ -7,5 +7,11 @@
             "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOg-8m1Aksg5h0U2JjZZRqZq3fQqXmzIKtlrskcBd-6A&s",
             "balance": 1500
         }
+            "id": 2,
+            "name": "lotsl",
+            "surname": "hyz",
+            "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYjwd9K1LjKxZIO6ybb8EmMTnUNTeiHOYZclWSJOPhAA&s=10",
+            "balance": 301
+        }       
     ]
 }
