@@ -1,5 +1,11 @@
 {
     "users": [
-        
+        {
+            "id": 3,
+            "name": "Hei",
+            "surname": "Zou",
+            "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6zdFzTLe2Q9lBj5roSBTCSK7Va6kioyIuHporNo0WRARX3vtBzfe72Uwy&s=10",
+            "balance": 1957
+        }   
     ]
 }
