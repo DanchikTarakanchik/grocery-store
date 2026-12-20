@@ -6,6 +6,20 @@
             "surname": "Zou",
             "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6zdFzTLe2Q9lBj5roSBTCSK7Va6kioyIuHporNo0WRARX3vtBzfe72Uwy&s=10",
             "balance": 1957
-        }   
+        },  
+        { 
+            "id": 1,
+            "name": "Danil",
+            "surname": "Kovalchuk",
+            "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQvD1q9_CukRUzTi5XXiqx1a3KEF16gvrh_Wrj4VhCJA&s=10",
+            "balance": 1989
+        },
+        {
+            "id": 2,
+            "name": "lotsl",
+            "surname": "hyz",
+            "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYjwd9K1LjKxZIO6ybb8EmMTnUNTeiHOYZclWSJOPhAA&s=10",
+            "balance": 301
+        }      
     ]
 }
